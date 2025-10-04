@@ -1,0 +1,1290 @@
+[
+  {
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "published_year": 1960,
+    "isbn": "978-0-06-112008-4",
+    "copies_available": 5
+  },
+  {
+    "title": "1984",
+    "author": "George Orwell",
+    "published_year": 1949,
+    "isbn": "978-0-452-28423-4",
+    "copies_available": 4
+  },
+  {
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "published_year": 1813,
+    "isbn": "978-0-14-143951-8",
+    "copies_available": 6
+  },
+  {
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "published_year": 1925,
+    "isbn": "978-0-7432-7356-5",
+    "copies_available": 3
+  },
+  {
+    "title": "Moby Dick",
+    "author": "Herman Melville",
+    "published_year": 1851,
+    "isbn": "978-0-14-243724-7",
+    "copies_available": 2
+  },
+  {
+    "title": "The Catcher in the Rye",
+    "author": "J.D. Salinger",
+    "published_year": 1951,
+    "isbn": "978-0-316-76948-0",
+    "copies_available": 4
+  },
+  {
+    "title": "Harry Potter and the Philosopher's Stone",
+    "author": "J.K. Rowling",
+    "published_year": 1997,
+    "isbn": "978-0-7475-3269-9",
+    "copies_available": 8
+  },
+  {
+    "title": "The Hobbit",
+    "author": "J.R.R. Tolkien",
+    "published_year": 1937,
+    "isbn": "978-0-547-92822-7",
+    "copies_available": 5
+  },
+  {
+    "title": "Lord of the Flies",
+    "author": "William Golding",
+    "published_year": 1954,
+    "isbn": "978-0-399-50148-7",
+    "copies_available": 3
+  },
+  {
+    "title": "Animal Farm",
+    "author": "George Orwell",
+    "published_year": 1945,
+    "isbn": "978-0-452-28424-1",
+    "copies_available": 4
+  },
+  {
+    "title": "Brave New World",
+    "author": "Aldous Huxley",
+    "published_year": 1932,
+    "isbn": "978-0-06-085052-4",
+    "copies_available": 3
+  },
+  {
+    "title": "The Chronicles of Narnia",
+    "author": "C.S. Lewis",
+    "published_year": 1950,
+    "isbn": "978-0-06-023481-4",
+    "copies_available": 6
+  },
+  {
+    "title": "Jane Eyre",
+    "author": "Charlotte Brontë",
+    "published_year": 1847,
+    "isbn": "978-0-14-144114-6",
+    "copies_available": 4
+  },
+  {
+    "title": "Wuthering Heights",
+    "author": "Emily Brontë",
+    "published_year": 1847,
+    "isbn": "978-0-14-143955-6",
+    "copies_available": 3
+  },
+  {
+    "title": "The Odyssey",
+    "author": "Homer",
+    "published_year": -800,
+    "isbn": "978-0-14-026886-7",
+    "copies_available": 2
+  },
+  {
+    "title": "The Iliad",
+    "author": "Homer",
+    "published_year": -762,
+    "isbn": "978-0-14-027536-0",
+    "copies_available": 2
+  },
+  {
+    "title": "Crime and Punishment",
+    "author": "Fyodor Dostoevsky",
+    "published_year": 1866,
+    "isbn": "978-0-14-044913-6",
+    "copies_available": 3
+  },
+  {
+    "title": "The Brothers Karamazov",
+    "author": "Fyodor Dostoevsky",
+    "published_year": 1880,
+    "isbn": "978-0-374-52797-9",
+    "copies_available": 2
+  },
+  {
+    "title": "War and Peace",
+    "author": "Leo Tolstoy",
+    "published_year": 1869,
+    "isbn": "978-0-14-303999-0",
+    "copies_available": 3
+  },
+  {
+    "title": "Anna Karenina",
+    "author": "Leo Tolstoy",
+    "published_year": 1877,
+    "isbn": "978-0-14-303500-8",
+    "copies_available": 2
+  },
+  {
+    "title": "The Divine Comedy",
+    "author": "Dante Alighieri",
+    "published_year": 1320,
+    "isbn": "978-0-14-044974-7",
+    "copies_available": 2
+  },
+  {
+    "title": "Hamlet",
+    "author": "William Shakespeare",
+    "published_year": 1603,
+    "isbn": "978-0-14-071454-4",
+    "copies_available": 5
+  },
+  {
+    "title": "Romeo and Juliet",
+    "author": "William Shakespeare",
+    "published_year": 1597,
+    "isbn": "978-0-7434-7712-3",
+    "copies_available": 5
+  },
+  {
+    "title": "Macbeth",
+    "author": "William Shakespeare",
+    "published_year": 1623,
+    "isbn": "978-0-7434-7712-4",
+    "copies_available": 4
+  },
+  {
+    "title": "Othello",
+    "author": "William Shakespeare",
+    "published_year": 1622,
+    "isbn": "978-0-7434-7712-5",
+    "copies_available": 3
+  },
+  {
+    "title": "The Adventures of Huckleberry Finn",
+    "author": "Mark Twain",
+    "published_year": 1884,
+    "isbn": "978-0-14-303949-5",
+    "copies_available": 4
+  },
+  {
+    "title": "The Adventures of Tom Sawyer",
+    "author": "Mark Twain",
+    "published_year": 1876,
+    "isbn": "978-0-14-303948-8",
+    "copies_available": 4
+  },
+  {
+    "title": "Frankenstein",
+    "author": "Mary Shelley",
+    "published_year": 1818,
+    "isbn": "978-0-14-143947-1",
+    "copies_available": 3
+  },
+  {
+    "title": "Dracula",
+    "author": "Bram Stoker",
+    "published_year": 1897,
+    "isbn": "978-0-14-143984-6",
+    "copies_available": 3
+  },
+  {
+    "title": "The Picture of Dorian Gray",
+    "author": "Oscar Wilde",
+    "published_year": 1890,
+    "isbn": "978-0-14-143957-0",
+    "copies_available": 2
+  },
+  {
+    "title": "Great Expectations",
+    "author": "Charles Dickens",
+    "published_year": 1861,
+    "isbn": "978-0-14-143956-3",
+    "copies_available": 3
+  },
+  {
+    "title": "A Tale of Two Cities",
+    "author": "Charles Dickens",
+    "published_year": 1859,
+    "isbn": "978-0-14-143960-0",
+    "copies_available": 4
+  },
+  {
+    "title": "Oliver Twist",
+    "author": "Charles Dickens",
+    "published_year": 1838,
+    "isbn": "978-0-14-143974-7",
+    "copies_available": 3
+  },
+  {
+    "title": "David Copperfield",
+    "author": "Charles Dickens",
+    "published_year": 1850,
+    "isbn": "978-0-14-143959-4",
+    "copies_available": 2
+  },
+  {
+    "title": "Les Misérables",
+    "author": "Victor Hugo",
+    "published_year": 1862,
+    "isbn": "978-0-14-044430-8",
+    "copies_available": 3
+  },
+  {
+    "title": "The Hunchback of Notre-Dame",
+    "author": "Victor Hugo",
+    "published_year": 1831,
+    "isbn": "978-0-14-044353-0",
+    "copies_available": 2
+  },
+  {
+    "title": "The Count of Monte Cristo",
+    "author": "Alexandre Dumas",
+    "published_year": 1844,
+    "isbn": "978-0-14-044926-6",
+    "copies_available": 3
+  },
+  {
+    "title": "The Three Musketeers",
+    "author": "Alexandre Dumas",
+    "published_year": 1844,
+    "isbn": "978-0-14-044925-9",
+    "copies_available": 4
+  },
+  {
+    "title": "Don Quixote",
+    "author": "Miguel de Cervantes",
+    "published_year": 1605,
+    "isbn": "978-0-06-093434-4",
+    "copies_available": 2
+  },
+  {
+    "title": "One Hundred Years of Solitude",
+    "author": "Gabriel García Márquez",
+    "published_year": 1967,
+    "isbn": "978-0-06-088328-7",
+    "copies_available": 3
+  },
+  {
+    "title": "Love in the Time of Cholera",
+    "author": "Gabriel García Márquez",
+    "published_year": 1985,
+    "isbn": "978-0-307-38973-6",
+    "copies_available": 2
+  },
+  {
+    "title": "The Alchemist",
+    "author": "Paulo Coelho",
+    "published_year": 1988,
+    "isbn": "978-0-06-112241-5",
+    "copies_available": 6
+  },
+  {
+    "title": "The Little Prince",
+    "author": "Antoine de Saint-Exupéry",
+    "published_year": 1943,
+    "isbn": "978-0-15-601219-5",
+    "copies_available": 5
+  },
+  {
+    "title": "The Stranger",
+    "author": "Albert Camus",
+    "published_year": 1942,
+    "isbn": "978-0-679-72020-4",
+    "copies_available": 3
+  },
+  {
+    "title": "The Plague",
+    "author": "Albert Camus",
+    "published_year": 1947,
+    "isbn": "978-0-679-72021-1",
+    "copies_available": 2
+  },
+  {
+    "title": "Siddhartha",
+    "author": "Hermann Hesse",
+    "published_year": 1922,
+    "isbn": "978-0-553-20884-8",
+    "copies_available": 3
+  },
+  {
+    "title": "Steppenwolf",
+    "author": "Hermann Hesse",
+    "published_year": 1927,
+    "isbn": "978-0-312-27867-4",
+    "copies_available": 2
+  },
+  {
+    "title": "The Trial",
+    "author": "Franz Kafka",
+    "published_year": 1925,
+    "isbn": "978-0-8052-0999-0",
+    "copies_available": 2
+  },
+  {
+    "title": "The Metamorphosis",
+    "author": "Franz Kafka",
+    "published_year": 1915,
+    "isbn": "978-0-553-21369-9",
+    "copies_available": 3
+  },
+  {
+    "title": "Catch-22",
+    "author": "Joseph Heller",
+    "published_year": 1961,
+    "isbn": "978-0-684-83339-9",
+    "copies_available": 3
+  },
+  {
+    "title": "Slaughterhouse-Five",
+    "author": "Kurt Vonnegut",
+    "published_year": 1969,
+    "isbn": "978-0-385-33384-9",
+    "copies_available": 3
+  },
+  {
+    "title": "The Bell Jar",
+    "author": "Sylvia Plath",
+    "published_year": 1963,
+    "isbn": "978-0-06-114852-1",
+    "copies_available": 3
+  },
+  {
+    "title": "The Color Purple",
+    "author": "Alice Walker",
+    "published_year": 1982,
+    "isbn": "978-0-15-119154-5",
+    "copies_available": 3
+  },
+  {
+    "title": "Beloved",
+    "author": "Toni Morrison",
+    "published_year": 1987,
+    "isbn": "978-1-4000-3341-6",
+    "copies_available": 2
+  },
+  {
+    "title": "The Handmaid's Tale",
+    "author": "Margaret Atwood",
+    "published_year": 1985,
+    "isbn": "978-0-385-49081-8",
+    "copies_available": 4
+  },
+  {
+    "title": "The Road",
+    "author": "Cormac McCarthy",
+    "published_year": 2006,
+    "isbn": "978-0-307-38789-3",
+    "copies_available": 3
+  },
+  {
+    "title": "Blood Meridian",
+    "author": "Cormac McCarthy",
+    "published_year": 1985,
+    "isbn": "978-0-679-72875-0",
+    "copies_available": 2
+  },
+  {
+    "title": "The Kite Runner",
+    "author": "Khaled Hosseini",
+    "published_year": 2003,
+    "isbn": "978-1-59448-000-3",
+    "copies_available": 5
+  },
+  {
+    "title": "A Thousand Splendid Suns",
+    "author": "Khaled Hosseini",
+    "published_year": 2007,
+    "isbn": "978-1-59448-950-1",
+    "copies_available": 4
+  },
+  {
+    "title": "The Book Thief",
+    "author": "Markus Zusak",
+    "published_year": 2005,
+    "isbn": "978-0-375-83100-3",
+    "copies_available": 5
+  },
+  {
+    "title": "Life of Pi",
+    "author": "Yann Martel",
+    "published_year": 2001,
+    "isbn": "978-0-15-100811-7",
+    "copies_available": 4
+  },
+  {
+    "title": "The Hunger Games",
+    "author": "Suzanne Collins",
+    "published_year": 2008,
+    "isbn": "978-0-439-02348-1",
+    "copies_available": 6
+  },
+  {
+    "title": "Divergent",
+    "author": "Veronica Roth",
+    "published_year": 2011,
+    "isbn": "978-0-06-202402-2",
+    "copies_available": 5
+  },
+  {
+    "title": "The Fault in Our Stars",
+    "author": "John Green",
+    "published_year": 2012,
+    "isbn": "978-0-14-242417-9",
+    "copies_available": 6
+  },
+  {
+    "title": "Looking for Alaska",
+    "author": "John Green",
+    "published_year": 2005,
+    "isbn": "978-0-14-240251-1",
+    "copies_available": 4
+  },
+  {
+    "title": "The Perks of Being a Wallflower",
+    "author": "Stephen Chbosky",
+    "published_year": 1999,
+    "isbn": "978-0-671-02734-6",
+    "copies_available": 4
+  },
+  {
+    "title": "Thirteen Reasons Why",
+    "author": "Jay Asher",
+    "published_year": 2007,
+    "isbn": "978-1-59514-188-4",
+    "copies_available": 3
+  },
+  {
+    "title": "The Giver",
+    "author": "Lois Lowry",
+    "published_year": 1993,
+    "isbn": "978-0-544-33626-9",
+    "copies_available": 5
+  },
+  {
+    "title": "Ender's Game",
+    "author": "Orson Scott Card",
+    "published_year": 1985,
+    "isbn": "978-0-812-55070-2",
+    "copies_available": 4
+  },
+  {
+    "title": "Dune",
+    "author": "Frank Herbert",
+    "published_year": 1965,
+    "isbn": "978-0-441-17271-9",
+    "copies_available": 3
+  },
+  {
+    "title": "Foundation",
+    "author": "Isaac Asimov",
+    "published_year": 1951,
+    "isbn": "978-0-553-29335-0",
+    "copies_available": 3
+  },
+  {
+    "title": "I, Robot",
+    "author": "Isaac Asimov",
+    "published_year": 1950,
+    "isbn": "978-0-553-29438-8",
+    "copies_available": 3
+  },
+  {
+    "title": "Fahrenheit 451",
+    "author": "Ray Bradbury",
+    "published_year": 1953,
+    "isbn": "978-1-451-67331-9",
+    "copies_available": 4
+  },
+  {
+    "title": "The Martian Chronicles",
+    "author": "Ray Bradbury",
+    "published_year": 1950,
+    "isbn": "978-0-380-97383-5",
+    "copies_available": 2
+  },
+  {
+    "title": "2001: A Space Odyssey",
+    "author": "Arthur C. Clarke",
+    "published_year": 1968,
+    "isbn": "978-0-451-45799-0",
+    "copies_available": 2
+  },
+  {
+    "title": "Rendezvous with Rama",
+    "author": "Arthur C. Clarke",
+    "published_year": 1973,
+    "isbn": "978-0-553-28789-2",
+    "copies_available": 2
+  },
+  {
+    "title": "Neuromancer",
+    "author": "William Gibson",
+    "published_year": 1984,
+    "isbn": "978-0-441-56959-0",
+    "copies_available": 2
+  },
+  {
+    "title": "Snow Crash",
+    "author": "Neal Stephenson",
+    "published_year": 1992,
+    "isbn": "978-0-553-08853-0",
+    "copies_available": 2
+  },
+  {
+    "title": "The Left Hand of Darkness",
+    "author": "Ursula K. Le Guin",
+    "published_year": 1969,
+    "isbn": "978-0-441-47812-5",
+    "copies_available": 2
+  },
+  {
+    "title": "A Wrinkle in Time",
+    "author": "Madeleine L'Engle",
+    "published_year": 1962,
+    "isbn": "978-0-312-36754-1",
+    "copies_available": 4
+  },
+  {
+    "title": "The Time Machine",
+    "author": "H.G. Wells",
+    "published_year": 1895,
+    "isbn": "978-0-553-21351-4",
+    "copies_available": 2
+  },
+  {
+    "title": "The War of the Worlds",
+    "author": "H.G. Wells",
+    "published_year": 1898,
+    "isbn": "978-0-553-21338-5",
+    "copies_available": 2
+  },
+  {
+    "title": "Twenty Thousand Leagues Under the Sea",
+    "author": "Jules Verne",
+    "published_year": 1870,
+    "isbn": "978-0-553-21252-4",
+    "copies_available": 2
+  },
+  {
+    "title": "Journey to the Center of the Earth",
+    "author": "Jules Verne",
+    "published_year": 1864,
+    "isbn": "978-0-553-21356-9",
+    "copies_available": 2
+  },
+  {
+    "title": "The Shining",
+    "author": "Stephen King",
+    "published_year": 1977,
+    "isbn": "978-0-307-74365-9",
+    "copies_available": 4
+  },
+  {
+    "title": "It",
+    "author": "Stephen King",
+    "published_year": 1986,
+    "isbn": "978-1-501-14243-0",
+    "copies_available": 4
+  },
+  {
+    "title": "The Stand",
+    "author": "Stephen King",
+    "published_year": 1978,
+    "isbn": "978-0-307-74366-6",
+    "copies_available": 3
+  },
+  {
+    "title": "Carrie",
+    "author": "Stephen King",
+    "published_year": 1974,
+    "isbn": "978-0-307-74369-7",
+    "copies_available": 3
+  },
+  {
+    "title": "Pet Sematary",
+    "author": "Stephen King",
+    "published_year": 1983,
+    "isbn": "978-0-307-74370-3",
+    "copies_available": 3
+  },
+  {
+    "title": "The Lord of the Rings",
+    "author": "J.R.R. Tolkien",
+    "published_year": 1954,
+    "isbn": "978-0-544-00341-5",
+    "copies_available": 5
+  },
+  {
+    "title": "The Silmarillion",
+    "author": "J.R.R. Tolkien",
+    "published_year": 1977,
+    "isbn": "978-0-618-39111-0",
+    "copies_available": 2
+  },
+  {
+    "title": "A Game of Thrones",
+    "author": "George R.R. Martin",
+    "published_year": 1996,
+    "isbn": "978-0-553-10354-0",
+    "copies_available": 6
+  },
+  {
+    "title": "A Clash of Kings",
+    "author": "George R.R. Martin",
+    "published_year": 1998,
+    "isbn": "978-0-553-10803-3",
+    "copies_available": 5
+  },
+  {
+    "title": "A Storm of Swords",
+    "author": "George R.R. Martin",
+    "published_year": 2000,
+    "isbn": "978-0-553-10663-3",
+    "copies_available": 5
+  },
+  {
+    "title": "The Name of the Wind",
+    "author": "Patrick Rothfuss",
+    "published_year": 2007,
+    "isbn": "978-0-7564-0407-9",
+    "copies_available": 4
+  },
+  {
+    "title": "The Wise Man's Fear",
+    "author": "Patrick Rothfuss",
+    "published_year": 2011,
+    "isbn": "978-0-7564-0473-4",
+    "copies_available": 4
+  },
+  {
+    "title": "The Way of Kings",
+    "author": "Brandon Sanderson",
+    "published_year": 2010,
+    "isbn": "978-0-7653-2635-5",
+    "copies_available": 3
+  },
+  {
+    "title": "Mistborn: The Final Empire",
+    "author": "Brandon Sanderson",
+    "published_year": 2006,
+    "isbn": "978-0-7653-5035-0",
+    "copies_available": 4
+  },
+  {
+    "title": "American Gods",
+    "author": "Neil Gaiman",
+    "published_year": 2001,
+    "isbn": "978-0-380-97365-1",
+    "copies_available": 3
+  },
+  {
+    "title": "Good Omens",
+    "author": "Neil Gaiman & Terry Pratchett",
+    "published_year": 1990,
+    "isbn": "978-0-060-85398-3",
+    "copies_available": 3
+  },
+  {
+    "title": "The Ocean at the End of the Lane",
+    "author": "Neil Gaiman",
+    "published_year": 2013,
+    "isbn": "978-0-062-25565-5",
+    "copies_available": 3
+  },
+  {
+    "title": "Coraline",
+    "author": "Neil Gaiman",
+    "published_year": 2002,
+    "isbn": "978-0-380-97778-9",
+    "copies_available": 4
+  },
+  {
+    "title": "The Graveyard Book",
+    "author": "Neil Gaiman",
+    "published_year": 2008,
+    "isbn": "978-0-060-53092-1",
+    "copies_available": 4
+  },
+  {
+    "title": "The Color of Magic",
+    "author": "Terry Pratchett",
+    "published_year": 1983,
+    "isbn": "978-0-06-085592-5",
+    "copies_available": 3
+  },
+  {
+    "title": "Guards! Guards!",
+    "author": "Terry Pratchett",
+    "published_year": 1989,
+    "isbn": "978-0-06-109220-5",
+    "copies_available": 3
+  },
+  {
+    "title": "Going Postal",
+    "author": "Terry Pratchett",
+    "published_year": 2004,
+    "isbn": "978-0-06-050293-6",
+    "copies_available": 2
+  },
+  {
+    "title": "The Princess Bride",
+    "author": "William Goldman",
+    "published_year": 1973,
+    "isbn": "978-0-15-602771-7",
+    "copies_available": 4
+  },
+  {
+    "title": "The Outsiders",
+    "author": "S.E. Hinton",
+    "published_year": 1967,
+    "isbn": "978-0-14-038572-4",
+    "copies_available": 5
+  },
+  {
+    "title": "Charlotte's Web",
+    "author": "E.B. White",
+    "published_year": 1952,
+    "isbn": "978-0-06-440055-8",
+    "copies_available": 6
+  },
+  {
+    "title": "Where the Wild Things Are",
+    "author": "Maurice Sendak",
+    "published_year": 1963,
+    "isbn": "978-0-06-025492-6",
+    "copies_available": 5
+  },
+  {
+    "title": "The Very Hungry Caterpillar",
+    "author": "Eric Carle",
+    "published_year": 1969,
+    "isbn": "978-0-399-22690-4",
+    "copies_available": 7
+  },
+  {
+    "title": "Green Eggs and Ham",
+    "author": "Dr. Seuss",
+    "published_year": 1960,
+    "isbn": "978-0-394-80016-7",
+    "copies_available": 8
+  },
+  {
+    "title": "The Cat in the Hat",
+    "author": "Dr. Seuss",
+    "published_year": 1957,
+    "isbn": "978-0-394-80001-3",
+    "copies_available": 8
+  },
+  {
+    "title": "Harry Potter and the Chamber of Secrets",
+    "author": "J.K. Rowling",
+    "published_year": 1998,
+    "isbn": "978-0-439-06486-6",
+    "copies_available": 7
+  },
+  {
+    "title": "Harry Potter and the Prisoner of Azkaban",
+    "author": "J.K. Rowling",
+    "published_year": 1999,
+    "isbn": "978-0-439-13635-8",
+    "copies_available": 7
+  },
+  {
+    "title": "Harry Potter and the Goblet of Fire",
+    "author": "J.K. Rowling",
+    "published_year": 2000,
+    "isbn": "978-0-439-13959-5",
+    "copies_available": 7
+  },
+  {
+    "title": "Harry Potter and the Order of the Phoenix",
+    "author": "J.K. Rowling",
+    "published_year": 2003,
+    "isbn": "978-0-439-35806-4",
+    "copies_available": 6
+  },
+  {
+    "title": "Harry Potter and the Half-Blood Prince",
+    "author": "J.K. Rowling",
+    "published_year": 2005,
+    "isbn": "978-0-439-78454-2",
+    "copies_available": 6
+  },
+  {
+    "title": "Harry Potter and the Deathly Hallows",
+    "author": "J.K. Rowling",
+    "published_year": 2007,
+    "isbn": "978-0-545-01022-1",
+    "copies_available": 6
+  },
+  {
+    "title": "The Da Vinci Code",
+    "author": "Dan Brown",
+    "published_year": 2003,
+    "isbn": "978-0-385-50420-1",
+    "copies_available": 5
+  },
+  {
+    "title": "Angels & Demons",
+    "author": "Dan Brown",
+    "published_year": 2000,
+    "isbn": "978-0-671-02735-3",
+    "copies_available": 4
+  },
+  {
+    "title": "The Girl with the Dragon Tattoo",
+    "author": "Stieg Larsson",
+    "published_year": 2005,
+    "isbn": "978-0-307-47347-9",
+    "copies_available": 4
+  },
+  {
+    "title": "Gone Girl",
+    "author": "Gillian Flynn",
+    "published_year": 2012,
+    "isbn": "978-0-307-58836-4",
+    "copies_available": 5
+  },
+  {
+    "title": "The Girl on the Train",
+    "author": "Paula Hawkins",
+    "published_year": 2015,
+    "isbn": "978-1-594-63402-8",
+    "copies_available": 5
+  },
+  {
+    "title": "Big Little Lies",
+    "author": "Liane Moriarty",
+    "published_year": 2014,
+    "isbn": "978-0-399-16724-3",
+    "copies_available": 4
+  },
+  {
+    "title": "The Silent Patient",
+    "author": "Alex Michaelides",
+    "published_year": 2019,
+    "isbn": "978-1-250-30170-7",
+    "copies_available": 5
+  },
+  {
+    "title": "Where the Crawdads Sing",
+    "author": "Delia Owens",
+    "published_year": 2018,
+    "isbn": "978-0-735-21909-0",
+    "copies_available": 6
+  },
+  {
+    "title": "Educated",
+    "author": "Tara Westover",
+    "published_year": 2018,
+    "isbn": "978-0-399-59050-4",
+    "copies_available": 5
+  },
+  {
+    "title": "Becoming",
+    "author": "Michelle Obama",
+    "published_year": 2018,
+    "isbn": "978-1-524-76313-8",
+    "copies_available": 6
+  },
+  {
+    "title": "Sapiens",
+    "author": "Yuval Noah Harari",
+    "published_year": 2011,
+    "isbn": "978-0-062-31609-6",
+    "copies_available": 4
+  },
+  {
+    "title": "Homo Deus",
+    "author": "Yuval Noah Harari",
+    "published_year": 2015,
+    "isbn": "978-0-062-46431-6",
+    "copies_available": 3
+  },
+  {
+    "title": "21 Lessons for the 21st Century",
+    "author": "Yuval Noah Harari",
+    "published_year": 2018,
+    "isbn": "978-0-525-51217-5",
+    "copies_available": 3
+  },
+  {
+    "title": "Thinking, Fast and Slow",
+    "author": "Daniel Kahneman",
+    "published_year": 2011,
+    "isbn": "978-0-374-53355-0",
+    "copies_available": 4
+  },
+  {
+    "title": "The Power of Habit",
+    "author": "Charles Duhigg",
+    "published_year": 2012,
+    "isbn": "978-0-812-98160-2",
+    "copies_available": 4
+  },
+  {
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "published_year": 2018,
+    "isbn": "978-0-735-21129-2",
+    "copies_available": 6
+  },
+  {
+    "title": "The 7 Habits of Highly Effective People",
+    "author": "Stephen Covey",
+    "published_year": 1989,
+    "isbn": "978-1-982-13769-9",
+    "copies_available": 5
+  },
+  {
+    "title": "How to Win Friends and Influence People",
+    "author": "Dale Carnegie",
+    "published_year": 1936,
+    "isbn": "978-0-671-02703-2",
+    "copies_available": 5
+  },
+  {
+    "title": "Rich Dad Poor Dad",
+    "author": "Robert Kiyosaki",
+    "published_year": 1997,
+    "isbn": "978-1-612-68002-1",
+    "copies_available": 5
+  },
+  {
+    "title": "The Lean Startup",
+    "author": "Eric Ries",
+    "published_year": 2011,
+    "isbn": "978-0-307-88789-4",
+    "copies_available": 3
+  },
+  {
+    "title": "Zero to One",
+    "author": "Peter Thiel",
+    "published_year": 2014,
+    "isbn": "978-0-804-13929-6",
+    "copies_available": 3
+  },
+  {
+    "title": "The Innovator's Dilemma",
+    "author": "Clayton Christensen",
+    "published_year": 1997,
+    "isbn": "978-0-062-06039-6",
+    "copies_available": 2
+  },
+  {
+    "title": "Good to Great",
+    "author": "Jim Collins",
+    "published_year": 2001,
+    "isbn": "978-0-066-62099-2",
+    "copies_available": 3
+  },
+  {
+    "title": "The Art of War",
+    "author": "Sun Tzu",
+    "published_year": -500,
+    "isbn": "978-1-590-30244-8",
+    "copies_available": 4
+  },
+  {
+    "title": "Man's Search for Meaning",
+    "author": "Viktor Frankl",
+    "published_year": 1946,
+    "isbn": "978-0-807-01427-1",
+    "copies_available": 4
+  },
+  {
+    "title": "The Republic",
+    "author": "Plato",
+    "published_year": -380,
+    "isbn": "978-0-14-044914-3",
+    "copies_available": 2
+  },
+  {
+    "title": "Meditations",
+    "author": "Marcus Aurelius",
+    "published_year": 180,
+    "isbn": "978-0-14-044933-4",
+    "copies_available": 3
+  },
+  {
+    "title": "The Prince",
+    "author": "Niccolò Machiavelli",
+    "published_year": 1532,
+    "isbn": "978-0-14-044107-9",
+    "copies_available": 2
+  },
+  {
+    "title": "Beyond Good and Evil",
+    "author": "Friedrich Nietzsche",
+    "published_year": 1886,
+    "isbn": "978-0-14-044923-5",
+    "copies_available": 2
+  },
+  {
+    "title": "Thus Spoke Zarathustra",
+    "author": "Friedrich Nietzsche",
+    "published_year": 1883,
+    "isbn": "978-0-14-044118-5",
+    "copies_available": 2
+  },
+  {
+    "title": "Being and Time",
+    "author": "Martin Heidegger",
+    "published_year": 1927,
+    "isbn": "978-0-06-131594-8",
+    "copies_available": 1
+  },
+  {
+    "title": "Critique of Pure Reason",
+    "author": "Immanuel Kant",
+    "published_year": 1781,
+    "isbn": "978-0-14-044747-7",
+    "copies_available": 1
+  },
+  {
+    "title": "A Brief History of Time",
+    "author": "Stephen Hawking",
+    "published_year": 1988,
+    "isbn": "978-0-553-38016-3",
+    "copies_available": 4
+  },
+  {
+    "title": "The Selfish Gene",
+    "author": "Richard Dawkins",
+    "published_year": 1976,
+    "isbn": "978-0-199-29114-4",
+    "copies_available": 3
+  },
+  {
+    "title": "The Origin of Species",
+    "author": "Charles Darwin",
+    "published_year": 1859,
+    "isbn": "978-0-14-043205-3",
+    "copies_available": 2
+  },
+  {
+    "title": "Cosmos",
+    "author": "Carl Sagan",
+    "published_year": 1980,
+    "isbn": "978-0-345-53943-4",
+    "copies_available": 3
+  },
+  {
+    "title": "The Double Helix",
+    "author": "James Watson",
+    "published_year": 1968,
+    "isbn": "978-0-743-21630-7",
+    "copies_available": 2
+  },
+  {
+    "title": "The Immortal Life of Henrietta Lacks",
+    "author": "Rebecca Skloot",
+    "published_year": 2010,
+    "isbn": "978-1-400-05217-2",
+    "copies_available": 3
+  },
+  {
+    "title": "Guns, Germs, and Steel",
+    "author": "Jared Diamond",
+    "published_year": 1997,
+    "isbn": "978-0-393-31755-8",
+    "copies_available": 3
+  },
+  {
+    "title": "The Wright Brothers",
+    "author": "David McCullough",
+    "published_year": 2015,
+    "isbn": "978-1-476-72748-6",
+    "copies_available": 2
+  },
+  {
+    "title": "Steve Jobs",
+    "author": "Walter Isaacson",
+    "published_year": 2011,
+    "isbn": "978-1-451-64853-9",
+    "copies_available": 4
+  },
+  {
+    "title": "Einstein: His Life and Universe",
+    "author": "Walter Isaacson",
+    "published_year": 2007,
+    "isbn": "978-0-743-26473-9",
+    "copies_available": 3
+  },
+  {
+    "title": "The Diary of a Young Girl",
+    "author": "Anne Frank",
+    "published_year": 1947,
+    "isbn": "978-0-553-29698-6",
+    "copies_available": 5
+  },
+  {
+    "title": "Night",
+    "author": "Elie Wiesel",
+    "published_year": 1960,
+    "isbn": "978-0-374-50001-6",
+    "copies_available": 4
+  },
+  {
+    "title": "Unbroken",
+    "author": "Laura Hillenbrand",
+    "published_year": 2010,
+    "isbn": "978-0-812-97424-6",
+    "copies_available": 4
+  },
+  {
+    "title": "The Glass Castle",
+    "author": "Jeannette Walls",
+    "published_year": 2005,
+    "isbn": "978-0-743-24754-1",
+    "copies_available": 4
+  },
+  {
+    "title": "Into the Wild",
+    "author": "Jon Krakauer",
+    "published_year": 1996,
+    "isbn": "978-0-385-48680-4",
+    "copies_available": 3
+  },
+  {
+    "title": "Into Thin Air",
+    "author": "Jon Krakauer",
+    "published_year": 1997,
+    "isbn": "978-0-385-49478-5",
+    "copies_available": 3
+  },
+  {
+    "title": "Wild",
+    "author": "Cheryl Strayed",
+    "published_year": 2012,
+    "isbn": "978-0-307-47601-2",
+    "copies_available": 4
+  },
+  {
+    "title": "Eat, Pray, Love",
+    "author": "Elizabeth Gilbert",
+    "published_year": 2006,
+    "isbn": "978-0-14-303841-2",
+    "copies_available": 4
+  },
+  {
+    "title": "The Subtle Art of Not Giving a F*ck",
+    "author": "Mark Manson",
+    "published_year": 2016,
+    "isbn": "978-0-062-45771-4",
+    "copies_available": 5
+  },
+  {
+    "title": "Everything Is F*cked",
+    "author": "Mark Manson",
+    "published_year": 2019,
+    "isbn": "978-0-062-88846-5",
+    "copies_available": 4
+  },
+  {
+    "title": "You Are a Badass",
+    "author": "Jen Sincero",
+    "published_year": 2013,
+    "isbn": "978-0-762-44792-4",
+    "copies_available": 4
+  },
+  {
+    "title": "Daring Greatly",
+    "author": "Brené Brown",
+    "published_year": 2012,
+    "isbn": "978-1-592-40849-3",
+    "copies_available": 3
+  },
+  {
+    "title": "The Four Agreements",
+    "author": "Don Miguel Ruiz",
+    "published_year": 1997,
+    "isbn": "978-1-878-42431-8",
+    "copies_available": 4
+  },
+  {
+    "title": "The Alchemist's Secret",
+    "author": "Scott Mariani",
+    "published_year": 2007,
+    "isbn": "978-0-007-23441-7",
+    "copies_available": 2
+  },
+  {
+    "title": "The Shadow of the Wind",
+    "author": "Carlos Ruiz Zafón",
+    "published_year": 2001,
+    "isbn": "978-0-14-303490-2",
+    "copies_available": 3
+  },
+  {
+    "title": "The Night Circus",
+    "author": "Erin Morgenstern",
+    "published_year": 2011,
+    "isbn": "978-0-385-53463-5",
+    "copies_available": 4
+  },
+  {
+    "title": "The Nightingale",
+    "author": "Kristin Hannah",
+    "published_year": 2015,
+    "isbn": "978-0-312-57721-3",
+    "copies_available": 5
+  },
+  {
+    "title": "All the Light We Cannot See",
+    "author": "Anthony Doerr",
+    "published_year": 2014,
+    "isbn": "978-1-476-74668-5",
+    "copies_available": 5
+  },
+  {
+    "title": "The Help",
+    "author": "Kathryn Stockett",
+    "published_year": 2009,
+    "isbn": "978-0-425-23220-0",
+    "copies_available": 5
+  },
+  {
+    "title": "The Secret Life of Bees",
+    "author": "Sue Monk Kidd",
+    "published_year": 2002,
+    "isbn": "978-0-142-00174-3",
+    "copies_available": 4
+  },
+  {
+    "title": "Water for Elephants",
+    "author": "Sara Gruen",
+    "published_year": 2006,
+    "isbn": "978-1-565-12499-2",
+    "copies_available": 4
+  },
+  {
+    "title": "The Time Traveler's Wife",
+    "author": "Audrey Niffenegger",
+    "published_year": 2003,
+    "isbn": "978-0-156-02943-8",
+    "copies_available": 3
+  },
+  {
+    "title": "The Lovely Bones",
+    "author": "Alice Sebold",
+    "published_year": 2002,
+    "isbn": "978-0-316-16881-2",
+    "copies_available": 4
+  }
+]
